@@ -1,0 +1,8 @@
+# venv
+venv
+
+# zip
+*.zip
+
+# .json
+*.json
